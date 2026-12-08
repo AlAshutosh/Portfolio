@@ -4,130 +4,231 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ashutosh Resume</title>
+    <meta name="description" content="Ashutosh Gupta: MCA graduate and Java / Spring Boot developer. Resume, skills and projects." />
+    <title>Ashutosh Gupta | Resume</title>
+    <style>
+        :root {
+            --text: #1f2933;
+            --muted: #52606d;
+            --accent: #0b6e4f;
+            --bg: #f5f7fa;
+            --card: #ffffff;
+            --line: #e4e7eb;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+
+        .page {
+            max-width: 860px;
+            margin: 32px auto;
+            padding: 40px;
+            background: var(--card);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        header {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        header img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        h1 { margin: 0 0 4px; font-size: 2rem; }
+
+        .contact { list-style: none; padding: 0; margin: 12px 0; }
+        .contact li { margin: 2px 0; }
+
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .summary { color: var(--muted); margin: 0; }
+
+        section { margin-top: 28px; }
+
+        h2 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 4px;
+            margin-bottom: 14px;
+        }
+
+        h3 { font-size: 1.05rem; margin: 0; }
+
+        .item { margin-bottom: 16px; }
+        .item p { margin: 2px 0 0; color: var(--muted); }
+
+        .skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+        .skills li {
+            background: #e3f4ee;
+            color: var(--accent);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        details {
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 10px 14px;
+            margin-bottom: 8px;
+        }
+        summary { cursor: pointer; font-weight: 600; }
+        details p { margin: 8px 0 0; color: var(--muted); }
+
+        footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--line);
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 640px) {
+            .page { margin: 0; padding: 24px 18px; border-radius: 0; }
+            header { flex-direction: column; text-align: center; }
+            header img { width: 120px; height: 120px; }
+        }
+
+        @media print {
+            body { background: #fff; }
+            .page { box-shadow: none; margin: 0; }
+            details { border: none; padding: 0; }
+        }
+    </style>
 </head>
 
 <body>
-    <div>
-        <!--Name & Contact -->
-        <div>
-            <h1>Ashutosh Gupta</h1>
-            <p>
-                Contact:<a href="ashutoshgupta0692@gmail.com">ashutoshgupta0692@gmail.com</a>
-            </p>
-            <p>
-                LinkedIn:<a href="https://www.linkedin.com/in/ashutosh-gupta84/">linkedin.com/in/ashutosh-gupta84/</a>
-            </p>
-            <p>
-                GitHub:<a href="https://github.com/AlAshutosh">github.com/AlAshutosh</a>
-            </p>
-        </div>
-        <!-- Profile Pic And Summery -->
-        <table>
-            <tr>
-                <td>
-                    <img src="dp.png" alt="Profile PIC" height="200dp" width="200dp" />
-                </td>
-                <td>
-                    <p>
-                        A well-organized, creative and goal- oriented graduate possessing<br>
-                        excellent communication, problem-solving and leadership skills<br>
-                        with a flair to explore suitable avenues in Computer Science<br>
-                        Engineering while developing advanced projects with efficiency and<br>
-                        quality.
-                    </p>
-                </td>
-            </tr>
-        </table>
-        <!-- Education Section -->
+    <main class="page">
+        <!-- Name, contact and summary -->
+        <header>
+            <img src="dp.png" alt="Photo of Ashutosh Gupta" />
+            <div>
+                <h1>Ashutosh Gupta</h1>
+                <ul class="contact">
+                    <li>Email: <a href="mailto:ashutoshgupta0692@gmail.com">ashutoshgupta0692@gmail.com</a></li>
+                    <li>LinkedIn: <a href="https://www.linkedin.com/in/ashutosh-gupta84/" target="_blank" rel="noopener">linkedin.com/in/ashutosh-gupta84</a></li>
+                    <li>GitHub: <a href="https://github.com/AlAshutosh" target="_blank" rel="noopener">github.com/AlAshutosh</a></li>
+                </ul>
+                <p class="summary">
+                    A well-organized, creative and goal-oriented graduate with excellent communication,
+                    problem-solving and leadership skills, keen to explore opportunities in Computer Science
+                    Engineering while building advanced projects with efficiency and quality.
+                </p>
+            </div>
+        </header>
+
+        <!-- Education -->
         <section>
-            <h2>Education Details</h2>
-            <ul>
-                <li>
-                    Masters in Computer Applications | Chandigarh University, Mohali
-                    <br />Session: 2023-2025 | Score: 7.56 CGPA (till)
-                </li>
-                <br />
-                <li>
-                    Bachelors in Computer Applications | Rama University, Kanpur
-                    <br />Session:2020-2023 | Score: 8.5 CGPA <br />Awarded a Gold Medal
-                    for Academic Excellence.
-                </li>
-            </ul>
+            <h2>Education</h2>
+            <div class="item">
+                <h3>Master of Computer Applications (MCA), Chandigarh University, Mohali</h3>
+                <p>2023–2025 · CGPA: 7.56</p>
+            </div>
+            <div class="item">
+                <h3>Bachelor of Computer Applications (BCA), Rama University, Kanpur</h3>
+                <p>2020–2023 · CGPA: 8.5 · Gold Medal for Academic Excellence</p>
+            </div>
         </section>
-        <!-- Training & Internship -->
+
+        <!-- Training & Internships -->
         <section>
-            <h2>Training & Internships</h2>
-            <ul>
-                <li>
-                    <h3>Bharat Intern. Certificate (10 April 2023--10 May2023)</h3>
-                    <p>Virtual Internship Program (App Development)</p>
-                </li>
-                <li>
-                    <h3>Digital marketing & Website designing using WordPress. (2022)</h3>
-                    <p>In this workshop, I learn how to design workshop and run website.</p>
-                </li>
-                <li>
-                    <h3>Data analysis using Python and R Language. (2022)</h3>
-                    <p>In this workshop, I learn how to manage data using Python and R programming language.</p>
-                </li>
-            </ul>
+            <h2>Training &amp; Internships</h2>
+            <div class="item">
+                <h3>Bharat Intern: App Development Virtual Internship</h3>
+                <p>10 April 2023 – 10 May 2023</p>
+            </div>
+            <div class="item">
+                <h3>Digital Marketing &amp; Website Design using WordPress (2022)</h3>
+                <p>Workshop on designing and running websites.</p>
+            </div>
+            <div class="item">
+                <h3>Data Analysis using Python and R (2022)</h3>
+                <p>Workshop on managing and analysing data with Python and R.</p>
+            </div>
         </section>
+
         <!-- Skills -->
         <section>
             <h2>Skills</h2>
-            <ul>
-                <li>JAVA</li>
-                <li>SQL</li>
+            <ul class="skills">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>SQL / MySQL</li>
                 <li>Python</li>
                 <li>HTML</li>
                 <li>CSS</li>
                 <li>JavaScript</li>
             </ul>
         </section>
+
+        <!-- Projects -->
+        <section>
+            <h2>Projects</h2>
+            <div class="item">
+                <h3><a href="https://github.com/AlAshutosh/Blog-Application" target="_blank" rel="noopener">Blog Application</a></h3>
+                <p>Spring Boot, Spring Security, Thymeleaf, MySQL. Users sign up, log in and manage their own blogs, with a word-frequency report.</p>
+            </div>
+            <div class="item">
+                <h3><a href="https://github.com/AlAshutosh/Banking-App" target="_blank" rel="noopener">Banking REST API</a></h3>
+                <p>Spring Boot, Spring Data JPA, MySQL. Account, deposit and withdrawal APIs with validation and JSON error handling.</p>
+            </div>
+            <div class="item">
+                <h3>Railway Reservation System (Online Reservation)</h3>
+                <p>Python, Django, SQLite, HTML, CSS, JavaScript, Bootstrap.</p>
+            </div>
+            <div class="item">
+                <h3><a href="https://alashutosh.github.io/Amazon_clone/" target="_blank" rel="noopener">Amazon Homepage UI Clone</a></h3>
+                <p>Responsive HTML and CSS layout.</p>
+            </div>
+            <div class="item">
+                <h3><a href="https://github.com/AlAshutosh/Coffee-Shop-Sales-Analysis" target="_blank" rel="noopener">Coffee Shop Sales Analysis</a></h3>
+                <p>Microsoft Excel dashboard with Power Query data preparation.</p>
+            </div>
+        </section>
+
         <!-- Achievements -->
         <section>
             <h2>Achievements</h2>
             <ul>
-                <li>Achieved GOLD Medal for Acadimic Excellence in Graduation.</li>
-                <li>Awarded Several times for the performance. </li>
+                <li>Gold Medal for Academic Excellence in graduation (BCA).</li>
+                <li>Awarded several times for performance.</li>
             </ul>
         </section>
-        <!-- Projects -->
+
+        <!-- FAQ -->
         <section>
-            <h2>Projects</h2>
-            <ul>
-                <li>
-                    <h3>Railway Reservation System (Online Reservation)</h3>
-                    <p>Technology: Python Django IDE: PyCharm/Atom Client-Side Technologies: HTML, CSS, JS, Bootstrap
-                        <br>Server-Side Technologies: Python Data Base Server: SQLite Operating System: Microsoft
-                        Windows/Linux
-                    </p>
-                </li>
-                <li>
-                    <h3>Amazon Clone</h3>
-                    <p>(Using Html, CSS, JavaScript)</p>
-                </li>
-                <li>
-                    <h3>Personal Portfolio</h3>
-                    <p>(Using Html, CSS, JavaScript)</p>
-                </li>
-            </ul>
-        </section>
-        <!-- FAQ Section -->
-        <section>
-            <h2>
-                Frequently Asked Questions..
-            </h2>
+            <h2>Frequently Asked Questions</h2>
             <details>
                 <summary>Tell me about yourself.</summary>
-                <p>I am an MCA student at Chandigarh University with strong skills in Python, Java, SQL, and web
+                <p>I am an MCA student at Chandigarh University with strong skills in Python, Java, SQL and web
                     development, backed by academic excellence and practical project experience.</p>
             </details>
             <details>
                 <summary>What are your key strengths?</summary>
-                <p>My key strengths include problem-solving, adaptability, and proficiency in Python, Java, and data
-                    analysis.</p>
+                <p>Problem-solving, adaptability, and proficiency in Python, Java and data analysis.</p>
             </details>
             <details>
                 <summary>Can you describe a significant project you've worked on?</summary>
@@ -136,20 +237,19 @@
             </details>
             <details>
                 <summary>Why should we hire you?</summary>
-                <p>My strong technical foundation, hands-on experience with projects, and commitment to delivering
+                <p>My strong technical foundation, hands-on project experience and commitment to delivering
                     high-quality work make me a valuable asset to your team.</p>
             </details>
             <details>
                 <summary>What are your career goals?</summary>
-                <p>To become a proficient full-stack developer, leveraging the MERN stack and contributing to impactful
-                    software solutions.</p>
+                <p>To become a proficient full-stack developer and contribute to impactful software solutions.</p>
             </details>
         </section>
-        <!-- Footer Section -->
+
         <footer>
-            <p>&copy; 2023 Ashutosh Gupta. All Rights Reserved.</p>
+            <p>&copy; Ashutosh Gupta</p>
         </footer>
-    </div>
+    </main>
 </body>
 
 </html>
