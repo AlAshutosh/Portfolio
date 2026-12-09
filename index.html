@@ -1,258 +1,313 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Ashutosh Gupta: Java Backend Developer (SDE-2), Spring Boot, Hibernate, REST APIs, Oracle DB. Resume, experience and projects." />
-    <title>Ashutosh Gupta | Resume</title>
-    <style>
-        :root {
-            --text: #1f2933;
-            --muted: #52606d;
-            --accent: #0b6e4f;
-            --bg: #f5f7fa;
-            --card: #ffffff;
-            --line: #e4e7eb;
-        }
-
-        * { box-sizing: border-box; }
-
-        body {
-            margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            color: var(--text);
-            background: var(--bg);
-            line-height: 1.6;
-        }
-
-        .page {
-            max-width: 860px;
-            margin: 32px auto;
-            padding: 40px;
-            background: var(--card);
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-        }
-
-        header {
-            display: flex;
-            gap: 32px;
-            align-items: center;
-            padding-bottom: 24px;
-            border-bottom: 1px solid var(--line);
-        }
-
-        header img {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
-            object-fit: cover;
-            flex-shrink: 0;
-        }
-
-        h1 { margin: 0 0 4px; font-size: 2rem; }
-
-        .role { margin: 0; color: var(--accent); font-weight: 600; }
-
-        .item-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-        .item-head span { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
-        .item ul { margin: 6px 0 0; padding-left: 20px; color: var(--muted); }
-
-        .contact { list-style: none; padding: 0; margin: 12px 0; }
-        .contact li { margin: 2px 0; }
-
-        a { color: var(--accent); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-
-        .summary { color: var(--muted); margin: 0; }
-
-        section { margin-top: 28px; }
-
-        h2 {
-            font-size: 1.2rem;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--accent);
-            border-bottom: 2px solid var(--accent);
-            padding-bottom: 4px;
-            margin-bottom: 14px;
-        }
-
-        h3 { font-size: 1.05rem; margin: 0; }
-
-        .item { margin-bottom: 16px; }
-        .item p { margin: 2px 0 0; color: var(--muted); }
-
-        .skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
-        .skills li {
-            background: #e3f4ee;
-            color: var(--accent);
-            padding: 4px 12px;
-            border-radius: 999px;
-            font-size: 0.9rem;
-            font-weight: 600;
-        }
-
-        details {
-            border: 1px solid var(--line);
-            border-radius: 8px;
-            padding: 10px 14px;
-            margin-bottom: 8px;
-        }
-        summary { cursor: pointer; font-weight: 600; }
-        details p { margin: 8px 0 0; color: var(--muted); }
-
-        footer {
-            margin-top: 32px;
-            padding-top: 16px;
-            border-top: 1px solid var(--line);
-            text-align: center;
-            color: var(--muted);
-            font-size: 0.85rem;
-        }
-
-        @media (max-width: 640px) {
-            .page { margin: 0; padding: 24px 18px; border-radius: 0; }
-            header { flex-direction: column; text-align: center; }
-            header img { width: 120px; height: 120px; }
-        }
-
-        @media print {
-            body { background: #fff; }
-            .page { box-shadow: none; margin: 0; }
-            details { border: none; padding: 0; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashutosh Gupta | Java Backend Developer</title>
+  <meta name="description" content="Ashutosh Gupta, Java Backend Developer (SDE-2) building fintech lending systems with Spring Boot, Hibernate and Oracle DB. Experience, projects and resume.">
+  <meta name="theme-color" content="#0b6e4f">
+  <link rel="canonical" href="https://ashutosh-gupta84.github.io/Portfolio/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ashutosh Gupta | Java Backend Developer">
+  <meta property="og:description" content="SDE-2 building loan origination and loan management systems with Spring Boot, Hibernate and Oracle DB.">
+  <meta property="og:url" content="https://ashutosh-gupta84.github.io/Portfolio/">
+  <meta property="og:image" content="https://ashutosh-gupta84.github.io/Portfolio/assets/img/ashutosh.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e4f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EAG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Apply the saved theme before the page paints, so there is no flash.
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ashutosh Gupta",
+    "jobTitle": "Java Backend Developer (SDE-2)",
+    "worksFor": {"@type": "Organization", "name": "Twinline Business Solutions"},
+    "url": "https://ashutosh-gupta84.github.io/Portfolio/",
+    "sameAs": ["https://github.com/Ashutosh-Gupta84", "https://www.linkedin.com/in/ashutosh-gupta84/"]
+  }
+  </script>
 </head>
 
 <body>
-    <main class="page">
-        <!-- Name, contact and summary -->
-        <header>
-            <img src="dp.png" alt="Photo of Ashutosh Gupta" />
-            <div>
-                <h1>Ashutosh Gupta</h1>
-                <p class="role">Java Backend Developer (SDE-2) · Spring Boot · Hibernate · REST APIs · Oracle DB</p>
-                <ul class="contact">
-                    <li>Email: <a href="mailto:ashutoshgupta0692@gmail.com">ashutoshgupta0692@gmail.com</a></li>
-                    <li>LinkedIn: <a href="https://www.linkedin.com/in/ashutosh-gupta84/" target="_blank" rel="noopener">linkedin.com/in/ashutosh-gupta84</a></li>
-                    <li>GitHub: <a href="https://github.com/Ashutosh-Gupta84" target="_blank" rel="noopener">github.com/Ashutosh-Gupta84</a></li>
-                </ul>
-                <p class="summary">
-                    Java Backend Developer (SDE-2) with 1.5+ years of hands-on experience, including a paid
-                    internship and a promotion from SDE-1, at a B2B fintech company. I ship production features
-                    in Loan Origination (LOS) and Loan Management (LMS) systems using Spring Boot, Hibernate and
-                    Oracle DB. MCA (2025) graduate and BCA Gold Medalist with strong OOP, DSA and REST API
-                    fundamentals.
-                </p>
-            </div>
-        </header>
+  <a class="skip" href="#main">Skip to content</a>
 
-        <!-- Experience -->
-        <section>
-            <h2>Experience</h2>
-            <div class="item">
-                <div class="item-head">
-                    <h3>Software Development Engineer (SDE-2), Twinline Business Solutions, Gurugram</h3>
-                    <span>Feb 2025 – Present</span>
-                </div>
-                <p>SDE-2 (Jul 2026 – Present) · SDE-1 (May 2025 – Jun 2026) · SDE Intern, paid (Feb – Apr 2025) · On-site</p>
-                <ul>
-                    <li>Develop and maintain the LOS and LMS modules of a B2B fintech web application using Java, Spring Boot, Hibernate, Thymeleaf and Oracle DB.</li>
-                    <li>Design and build RESTful APIs with request validation, centralized error handling and Spring Security role-based access control.</li>
-                    <li>Integrate multiple third-party APIs for financial and notification services.</li>
-                    <li>Deliver full-stack features with responsive Thymeleaf, HTML, CSS and JavaScript views alongside the backend logic.</li>
-                </ul>
-            </div>
-            <div class="item">
-                <div class="item-head">
-                    <h3>App Development Intern (Virtual), Bharat Intern</h3>
-                    <span>Apr – May 2023</span>
-                </div>
-                <ul>
-                    <li>Built and deployed a functional web application with integrated front-end and back-end.</li>
-                </ul>
-            </div>
-        </section>
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Ashutosh Gupta, back to top"><span>AG</span>Ashutosh Gupta</a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to dark theme">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
 
-        <!-- Education -->
-        <section>
-            <h2>Education</h2>
-            <div class="item">
-                <h3>Master of Computer Applications (MCA), Chandigarh University, Mohali</h3>
-                <p>2023–2025 · CGPA: 7.56</p>
-            </div>
-            <div class="item">
-                <h3>Bachelor of Computer Applications (BCA), Rama University, Kanpur</h3>
-                <p>2020–2023 · CGPA: 8.5 · Gold Medal for Academic Excellence</p>
-            </div>
-        </section>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Java Backend Developer · SDE-2</p>
+          <h1>Ashutosh Gupta</h1>
+          <p class="lead">I build lending software for a B2B fintech: <strong>loan origination and loan management systems</strong> in Java, Spring Boot, Hibernate and Oracle DB, from REST APIs to the screens people use every day.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">See my projects</a>
+            <a class="btn" href="mailto:ashutoshgupta0692@gmail.com">Email me</a>
+            <button class="btn ghost" type="button" id="print">Save resume as PDF</button>
+          </div>
+          <ul class="social" aria-label="Profiles">
+            <li><a href="https://github.com/Ashutosh-Gupta84" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.1 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+              github.com/Ashutosh-Gupta84</a></li>
+            <li><a href="https://www.linkedin.com/in/ashutosh-gupta84/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+              linkedin.com/in/ashutosh-gupta84</a></li>
+            <li class="print-only">ashutoshgupta0692@gmail.com</li>
+          </ul>
+        </div>
+        <figure class="portrait">
+          <img src="assets/img/ashutosh.jpg" alt="Ashutosh Gupta" width="480" height="480">
+          <figcaption><span class="dot" aria-hidden="true"></span>Gurugram, India</figcaption>
+        </figure>
+      </div>
 
-        <!-- Skills -->
-        <section>
-            <h2>Skills</h2>
-            <ul class="skills">
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>Spring Security</li>
-                <li>Spring Data JPA</li>
-                <li>Hibernate</li>
-                <li>REST APIs</li>
-                <li>Thymeleaf</li>
-                <li>Oracle DB</li>
-                <li>MySQL</li>
-                <li>SQL</li>
-                <li>Python</li>
-                <li>Django</li>
-                <li>JavaScript</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Git &amp; GitHub</li>
-                <li>Postman</li>
-                <li>OOP</li>
-                <li>Data Structures &amp; Algorithms</li>
+      <div class="wrap">
+        <ul class="stats">
+          <li><b>1.5+ years</b><span>building production fintech software</span></li>
+          <li><b>SDE-1 → SDE-2</b><span>promoted within 14 months</span></li>
+          <li><b>5 projects</b><span>open source, tested in CI</span></li>
+          <li><b>Gold Medal</b><span>BCA, academic excellence</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="block" id="experience">
+      <div class="wrap">
+        <h2 class="title"><span>01</span>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="tl-head">
+              <h3>Software Development Engineer, Twinline Business Solutions</h3>
+              <span class="when">Feb 2025 – Present</span>
+            </div>
+            <p class="where">Gurugram · On-site · B2B fintech</p>
+            <ol class="steps" aria-label="Roles">
+              <li><b>SDE-2</b> Jul 2026 – Present</li>
+              <li><b>SDE-1</b> May 2025 – Jun 2026</li>
+              <li><b>SDE Intern (paid)</b> Feb – Apr 2025</li>
+            </ol>
+            <ul class="points">
+              <li>Develop and maintain the <b>Loan Origination (LOS)</b> and <b>Loan Management (LMS)</b> modules of a B2B fintech web application, using Java, Spring Boot, Hibernate, Thymeleaf and Oracle DB.</li>
+              <li>Design and build REST APIs with request validation, centralised error handling and Spring Security role-based access control.</li>
+              <li>Integrate third-party APIs for financial and notification services.</li>
+              <li>Deliver full-stack features, with responsive Thymeleaf, HTML, CSS and JavaScript views alongside the backend logic.</li>
             </ul>
-        </section>
-
-        <!-- Projects -->
-        <section>
-            <h2>Projects</h2>
-            <div class="item">
-                <h3><a href="https://github.com/Ashutosh-Gupta84/Blog-Application" target="_blank" rel="noopener">Blog Application</a></h3>
-                <p>Spring Boot, Spring Security, Thymeleaf, MySQL. Users sign up, log in and manage their own blogs, with a word-frequency report.</p>
+          </li>
+          <li>
+            <div class="tl-head">
+              <h3>App Development Intern, Bharat Intern</h3>
+              <span class="when">Apr – May 2023</span>
             </div>
-            <div class="item">
-                <h3><a href="https://github.com/Ashutosh-Gupta84/Banking-App" target="_blank" rel="noopener">Banking REST API</a></h3>
-                <p>Spring Boot, Spring Data JPA, Hibernate, MySQL. Core-banking REST API with account management, atomic fund transfers, transaction history, validation and unit tests.</p>
-            </div>
-            <div class="item">
-                <h3><a href="https://github.com/Ashutosh-Gupta84/Railway-Reservation-System" target="_blank" rel="noopener">Railway Reservation System</a></h3>
-                <p>Python, Django, SQLite, Bootstrap. Online train ticket booking with passenger and admin dashboards.</p>
-            </div>
-            <div class="item">
-                <h3><a href="https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis" target="_blank" rel="noopener">Coffee Shop Sales Analysis</a></h3>
-                <p>Microsoft Excel dashboard with Power Query data preparation.</p>
-            </div>
-        </section>
-
-        <!-- Certifications -->
-        <section>
-            <h2>Certifications</h2>
-            <ul>
-                <li>SQL, HackerRank (2024)</li>
-                <li>Data Analytics, IBM, Coursera (2024)</li>
-                <li>Java, Infosys Springboard</li>
-                <li>Python Specialization, University of Michigan, Coursera</li>
+            <p class="where">Virtual</p>
+            <ul class="points">
+              <li>Built and deployed a working web application with an integrated front end and back end.</li>
             </ul>
-        </section>
+          </li>
+        </ol>
+      </div>
+    </section>
 
+    <!-- Projects -->
+    <section class="block alt" id="projects">
+      <div class="wrap">
+        <div class="title-row">
+          <h2 class="title"><span>02</span>Projects</h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="chip on" data-f="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-f="java" aria-pressed="false">Java</button>
+            <button type="button" class="chip" data-f="python" aria-pressed="false">Python</button>
+            <button type="button" class="chip" data-f="android" aria-pressed="false">Android</button>
+            <button type="button" class="chip" data-f="data" aria-pressed="false">Data</button>
+          </div>
+        </div>
 
+        <div class="projects">
+          <article class="project featured" data-tags="java">
+            <a class="shot" href="https://github.com/Ashutosh-Gupta84/Blog-Application" target="_blank" rel="noopener" tabindex="-1">
+              <img src="assets/projects/blog.jpg" alt="Explore page of the Blog Application, showing posts in a grid with search" loading="lazy" width="1400" height="1164">
+            </a>
+            <div class="body">
+              <p class="kind">Full-stack web app</p>
+              <h3>Blog Application</h3>
+              <p>A multi-user blogging platform with sign-up, login and roles. Anyone can explore and search posts; signed-in users write, comment and see a word-frequency report.</p>
+              <ul class="points">
+                <li>Explore page with search by title, text or author and paging</li>
+                <li>Comments that the author, the post owner or an admin can remove</li>
+                <li>Spring Security 7 with user and admin roles; 24 automated tests</li>
+              </ul>
+              <ul class="tags"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Security</li><li>JPA</li><li>Thymeleaf</li><li>MySQL</li><li>Docker</li></ul>
+              <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Blog-Application" target="_blank" rel="noopener">Source code →</a></p>
+            </div>
+          </article>
 
-        <footer>
-            <p>&copy; Ashutosh Gupta</p>
-        </footer>
-    </main>
+          <article class="project featured" data-tags="java">
+            <a class="shot" href="https://github.com/Ashutosh-Gupta84/Banking-App" target="_blank" rel="noopener" tabindex="-1">
+              <img src="assets/projects/banking.jpg" alt="Account statement endpoint in Swagger UI with credit and debit totals" loading="lazy" width="993" height="1400">
+            </a>
+            <div class="body">
+              <p class="kind">REST API</p>
+              <h3>Banking REST API</h3>
+              <p>A core-banking API covering accounts, deposits, withdrawals and fund transfers, with full transaction history and documented endpoints.</p>
+              <ul class="points">
+                <li>Atomic fund transfers with validation and clear error responses</li>
+                <li>Account statements filtered by date range and type, with paging and credit and debit totals</li>
+                <li>Swagger docs, Docker Compose with MySQL, 28 tests in CI</li>
+              </ul>
+              <ul class="tags"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Data JPA</li><li>Hibernate</li><li>MySQL</li><li>OpenAPI</li><li>Docker</li></ul>
+              <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Banking-App" target="_blank" rel="noopener">Source code →</a></p>
+            </div>
+          </article>
+
+          <article class="project" data-tags="python">
+            <a class="shot" href="https://github.com/Ashutosh-Gupta84/Railway-Reservation-System" target="_blank" rel="noopener" tabindex="-1">
+              <img src="assets/projects/railway.jpg" alt="Train search results in the Railway Reservation System" loading="lazy" width="1400" height="875">
+            </a>
+            <div class="body">
+              <p class="kind">Full-stack web app</p>
+              <h3>Railway Reservation System</h3>
+              <p>Search trains, book seats, pay and download an e-ticket, with an admin area for trains, bookings and users.</p>
+              <ul class="tags"><li>Python</li><li>Django 5.2</li><li>SQLite</li><li>Bootstrap</li><li>Gunicorn</li></ul>
+              <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Railway-Reservation-System" target="_blank" rel="noopener">Source code →</a></p>
+            </div>
+          </article>
+
+          <article class="project phone" data-tags="android java">
+            <a class="shot" href="https://github.com/Ashutosh-Gupta84/Temperature-Converter" target="_blank" rel="noopener" tabindex="-1">
+              <img src="assets/projects/temperature.jpg" alt="Temperature Converter app converting 37 degrees Celsius" loading="lazy" width="405" height="900">
+            </a>
+            <div class="body">
+              <p class="kind">Android app</p>
+              <h3>Temperature Converter</h3>
+              <p>Converts Celsius, Fahrenheit and Kelvin live as you type, with quick picks, the formula on screen, and light and dark themes.</p>
+              <ul class="tags"><li>Java</li><li>Android SDK 36</li><li>Material 3</li><li>Espresso</li></ul>
+              <p class="links">
+                <a href="https://github.com/Ashutosh-Gupta84/Temperature-Converter" target="_blank" rel="noopener">Source code →</a>
+                <a href="https://github.com/Ashutosh-Gupta84/Temperature-Converter/releases/latest" target="_blank" rel="noopener">Download APK →</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project" data-tags="data python">
+            <a class="shot" href="https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis" target="_blank" rel="noopener" tabindex="-1">
+              <img src="assets/projects/coffee.jpg" alt="Excel dashboard of coffee shop sales by month, store, product and hour" loading="lazy" width="1400" height="661">
+            </a>
+            <div class="body">
+              <p class="kind">Data analysis</p>
+              <h3>Coffee Shop Sales Analysis</h3>
+              <p>149K transactions from three stores, analysed in an interactive Excel dashboard and again in a Python notebook, ending in practical recommendations.</p>
+              <ul class="tags"><li>Excel</li><li>Power Query</li><li>Python</li><li>pandas</li><li>Jupyter</li></ul>
+              <p class="links">
+                <a href="https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis" target="_blank" rel="noopener">Source code →</a>
+                <a href="https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis/blob/main/coffee-shop-analysis.ipynb" target="_blank" rel="noopener">Notebook →</a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="block" id="skills">
+      <div class="wrap">
+        <h2 class="title"><span>03</span>Skills</h2>
+        <div class="skills">
+          <div>
+            <h3>Backend</h3>
+            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>Spring Data JPA</li><li>Hibernate</li><li>REST APIs</li><li>Python</li><li>Django</li></ul>
+          </div>
+          <div>
+            <h3>Databases</h3>
+            <ul class="tags"><li>Oracle DB</li><li>MySQL</li><li>SQL</li><li>H2</li></ul>
+          </div>
+          <div>
+            <h3>Frontend</h3>
+            <ul class="tags"><li>Thymeleaf</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+          </div>
+          <div>
+            <h3>Tools &amp; practices</h3>
+            <ul class="tags"><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Docker</li><li>Maven</li><li>Postman</li><li>JUnit &amp; Mockito</li><li>OOP</li><li>Data Structures &amp; Algorithms</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & certifications -->
+    <section class="block alt" id="education">
+      <div class="wrap two-col">
+        <div>
+          <h2 class="title"><span>04</span>Education</h2>
+          <ul class="edu">
+            <li>
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p>Chandigarh University, Mohali</p>
+              <p class="meta">2023 – 2025 · CGPA 7.56</p>
+            </li>
+            <li>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p>Rama University, Kanpur</p>
+              <p class="meta">2020 – 2023 · CGPA 8.5 · <b>Gold Medal for Academic Excellence</b></p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="title"><span>05</span>Certifications</h2>
+          <ul class="certs">
+            <li><b>SQL</b><span>HackerRank · 2024</span></li>
+            <li><b>Data Analytics</b><span>IBM, Coursera · 2024</span></li>
+            <li><b>Java</b><span>Infosys Springboard</span></li>
+            <li><b>Python Specialization</b><span>University of Michigan, Coursera</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <h2>Let's work together</h2>
+          <p>Open to Java backend roles and interesting fintech problems. The quickest way to reach me is email.</p>
+        </div>
+        <div class="cta">
+          <a class="btn light" href="mailto:ashutoshgupta0692@gmail.com">ashutoshgupta0692@gmail.com</a>
+          <a class="btn outline" href="https://www.linkedin.com/in/ashutosh-gupta84/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">© <span id="year">2026</span> Ashutosh Gupta · Built with HTML, CSS and a little JavaScript · <a href="https://github.com/Ashutosh-Gupta84/Portfolio" target="_blank" rel="noopener">Source</a></div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
-
 </html>
