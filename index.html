@@ -151,38 +151,38 @@
 
         <div class="projects">
           <article class="project featured" data-tags="java">
-            <a class="shot" href="https://github.com/Ashutosh-Gupta84/Blog-Application" target="_blank" rel="noopener" tabindex="-1">
-              <img src="assets/projects/blog.jpg" alt="Explore page of the Blog Application, showing posts in a grid with search" loading="lazy" width="1400" height="1164">
-            </a>
-            <div class="body">
-              <p class="kind">Full-stack web app</p>
-              <h3>Blog Application</h3>
-              <p>A multi-user blogging platform with sign-up, login and roles. Anyone can explore and search posts; signed-in users write, comment and see a word-frequency report.</p>
-              <ul class="points">
-                <li>Explore page with search by title, text or author and paging</li>
-                <li>Comments that the author, the post owner or an admin can remove</li>
-                <li>Spring Security 7 with user and admin roles; 24 automated tests</li>
-              </ul>
-              <ul class="tags"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Security</li><li>JPA</li><li>Thymeleaf</li><li>MySQL</li><li>Docker</li></ul>
-              <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Blog-Application" target="_blank" rel="noopener">Source code →</a></p>
-            </div>
-          </article>
-
-          <article class="project featured" data-tags="java">
             <a class="shot" href="https://github.com/Ashutosh-Gupta84/Banking-App" target="_blank" rel="noopener" tabindex="-1">
               <img src="assets/projects/banking.jpg" alt="Account statement endpoint in Swagger UI with credit and debit totals" loading="lazy" width="993" height="1400">
             </a>
             <div class="body">
               <p class="kind">REST API</p>
               <h3>Banking REST API</h3>
-              <p>A core-banking API covering accounts, deposits, withdrawals and fund transfers, with full transaction history and documented endpoints.</p>
+              <p>A core-banking API covering accounts, deposits, withdrawals and fund transfers, secured with JWT, safe to retry and correct under concurrent load.</p>
               <ul class="points">
-                <li>Atomic fund transfers with validation and clear error responses</li>
-                <li>Account statements filtered by date range and type, with paging and credit and debit totals</li>
-                <li>Swagger docs, Docker Compose with MySQL, 28 tests in CI</li>
+                <li>JWT login: customers see only their own accounts, admins see all</li>
+                <li>Idempotent transfers (Idempotency-Key) and optimistic locking, so money never moves twice and no update is lost</li>
+                <li>Flyway migrations, filtered and paged statements, Swagger docs; 41 tests in CI, also on MySQL 9.7</li>
               </ul>
-              <ul class="tags"><li>Java 21</li><li>Spring Boot 4</li><li>Spring Data JPA</li><li>Hibernate</li><li>MySQL</li><li>OpenAPI</li><li>Docker</li></ul>
+              <ul class="tags"><li>Java 25</li><li>Spring Boot 4</li><li>Spring Security</li><li>JWT</li><li>Hibernate</li><li>Flyway</li><li>MySQL</li><li>Docker</li></ul>
               <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Banking-App" target="_blank" rel="noopener">Source code →</a></p>
+            </div>
+          </article>
+
+          <article class="project featured" data-tags="java">
+            <a class="shot" href="https://github.com/Ashutosh-Gupta84/Blog-Application" target="_blank" rel="noopener" tabindex="-1">
+              <img src="assets/projects/blog.jpg" alt="Explore page of the Blog Application: post cards with excerpts, likes and comment counts" loading="lazy" width="1400" height="1120">
+            </a>
+            <div class="body">
+              <p class="kind">Full-stack web app</p>
+              <h3>Blog Application</h3>
+              <p>A multi-user blogging platform with sign-up, login and roles. Signed-in users write posts in Markdown, like, comment, search everyone's posts and see a word-frequency report.</p>
+              <ul class="points">
+                <li>Markdown posts rendered safely (raw HTML escaped), likes, and comments with moderation</li>
+                <li>Explore page with search by title, text or author and paging</li>
+                <li>Read-only JSON API; Spring Security 7 with user and admin roles; 37 automated tests</li>
+              </ul>
+              <ul class="tags"><li>Java 25</li><li>Spring Boot 4</li><li>Spring Security</li><li>JPA</li><li>Thymeleaf</li><li>MySQL</li><li>Docker</li></ul>
+              <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Blog-Application" target="_blank" rel="noopener">Source code →</a></p>
             </div>
           </article>
 
@@ -193,8 +193,8 @@
             <div class="body">
               <p class="kind">Full-stack web app</p>
               <h3>Railway Reservation System</h3>
-              <p>Search trains, book seats, pay and download an e-ticket, with an admin area for trains, bookings and users.</p>
-              <ul class="tags"><li>Python</li><li>Django 5.2</li><li>SQLite</li><li>Bootstrap</li><li>Gunicorn</li></ul>
+              <p>Search trains, book seats, pay and download an e-ticket, with a staff-only admin area. The last seat can't be double-booked: the check and booking run in one locked transaction.</p>
+              <ul class="tags"><li>Python 3.14</li><li>Django 6.1</li><li>PostgreSQL</li><li>Bootstrap</li><li>Gunicorn</li></ul>
               <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Railway-Reservation-System" target="_blank" rel="noopener">Source code →</a></p>
             </div>
           </article>
@@ -207,7 +207,7 @@
               <p class="kind">Android app</p>
               <h3>Temperature Converter</h3>
               <p>Converts Celsius, Fahrenheit and Kelvin live as you type, with quick picks, the formula on screen, and light and dark themes.</p>
-              <ul class="tags"><li>Java</li><li>Android SDK 36</li><li>Material 3</li><li>Espresso</li></ul>
+              <ul class="tags"><li>Java</li><li>Android SDK 37</li><li>Material 3</li><li>Espresso</li></ul>
               <p class="links">
                 <a href="https://github.com/Ashutosh-Gupta84/Temperature-Converter" target="_blank" rel="noopener">Source code →</a>
                 <a href="https://github.com/Ashutosh-Gupta84/Temperature-Converter/releases/latest" target="_blank" rel="noopener">Download APK →</a>
